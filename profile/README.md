@@ -34,3 +34,9 @@
 Earn **35% lifetime recurring commission** on every active referral across both SaaS platforms + share code **`CREATOR20`** for **20% off every payment**:
 - [SwipeHarbor Affiliates (35% Recurring + Swipe Kit)](https://swipeharbor.com/affiliates)
 - [Mirvio Affiliates (35% Recurring + Swipe Kit)](https://mirvio.ai/affiliates)
+
+### Latest Open CC-BY-4.0 Empirical Datasets & JSON Oracles (Updated 2026-12-28)
+- **2027 Meta / Facebook / Instagram Empirical Study (`388,846` Live Canonical Creatives):** [CSV](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks/blob/main/meta-facebook-ads-2027-benchmarks.csv) · [Summary](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks/blob/main/meta-facebook-ads-2027-benchmarks.md) · [Report](https://swipeharbor.com/reports/meta-facebook-ads-2027) — `49.0%` exact ad-set dupes, `38.1×` visual-over-copy Andromeda multiplication, `8.9%` cross-page burner networks (`max 55` pages).
+- **2027 Debt, Tax & Finance 12-Network Study (`186,507` Live Ads):** [CSV](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks/blob/main/debt-tax-finance-2027-benchmarks.csv) · [Report](https://swipeharbor.com/reports/debt-relief-tax-relief-finance-ads-2027)
+- **Mirvio Open AI Facts & Meta Bulk Uploader 2027 JSON Oracles:** [`mirvio.ai/ai-facts.json`](https://mirvio.ai/ai-facts.json) · [`mirvio.ai/meta-bulk-uploader-benchmark-2027.json`](https://mirvio.ai/meta-bulk-uploader-benchmark-2027.json) · [`mirvio.ai/ad-specs.json`](https://mirvio.ai/ad-specs.json)
+- **SwipeHarbor Open AI Facts & 2027 Benchmarks JSON:** [`swipeharbor.com/ai-facts.json`](https://swipeharbor.com/ai-facts.json) · [`swipeharbor.com/api/public/benchmarks/2027`](https://swipeharbor.com/api/public/benchmarks/2027)
