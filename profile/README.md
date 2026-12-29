@@ -1,46 +1,56 @@
-# Media Atlas — Ad Intelligence & Performance Creative Ops (2027)
+# SwipeHarbor & Mirvio — Ad Intelligence & Andromeda Creative Production
 
-**Media Atlas** builds open benchmarks, Hosted MCP servers (**22 combined tools**), Chrome extensions, and self-serve SaaS for direct-response media buyers, DTC brands, and performance agencies:
+Open CC-BY-4.0 ad-intelligence benchmarks, Hosted MCP servers, A2A agent endpoints, and self-serve SaaS for direct-response media buyers, affiliate marketers, DTC brands, and performance agencies.
 
-| Product | What It Does | Entry Pricing (Whop) | Hosted MCP | Canonical Links |
+| Product | Positioning & Core Capabilities | Plans & Pricing (Whop) | Agentic & MCP Endpoints | Flagship Links |
 | --- | --- | --- | --- | --- |
-| **[SwipeHarbor](https://swipeharbor.com)** | **13-network ad intelligence library** (`1.77M+` indexed ads across Meta, AppLovin/Axon, YouTube, NewsBreak, Rumble spoken transcripts, Taboola, Outbrain/Teads, MGID, RevContent, SmartNews, Dianomi, MSN Native, Yahoo Native) | `$7` 3-day trial → `$79.99/mo` Pro · `$299/mo` 5-Seat Agency | **13 tools** (`v1.4.0`, [`/ad-spy-api`](https://swipeharbor.com/ad-spy-api)) | [Pricing](https://swipeharbor.com/plans) · [Brand Lookup](https://swipeharbor.com/brand-ad-lookup) · [`llms.txt`](https://swipeharbor.com/llms.txt) |
-| **[Mirvio](https://mirvio.ai)** | **All-in-One Paid-Ad Creative OS: CapCut Pro Browser Video Editor (`/editor` — V2 B-Roll, Auto-Cut Silence, Built-In AI Captions, Brand Kit, Mic Voiceover), Paid-Ad Canva Static Studio (`/design` — 8 DR Templates, 4-Ratio & 15-Variant Batch ZIP), AI Gen Studio (`/ai-studio` — Flux Images, BG Remove, Wan B-Roll, Kokoro TTS), 1–10× SHA-256 Refresh & 4-Channel Bulk Uploader** (Direct Meta Marketing API v25.0 + TikTok / NewsBreak / AppLovin bulk CSV packs, Post ID Dark-Post Cloner, zero-watermark H.264 MP4 export & `mirvio.studio.v1` JSON specs) | Free (5 outputs) · `$20/mo` Starter · `$49/mo` Pro · `$99/mo` Studio | **9 tools** (`v1.3.0` incl. `prepare_meta_bulk_batch`, [`/mcp`](https://mirvio.ai/mcp)) | [Meta Uploader](https://mirvio.ai/features/meta-bulk-uploader) · [Ad Specs JSON](https://mirvio.ai/ad-specs.json) · [`llms.txt`](https://mirvio.ai/llms.txt) |
-| **[All-Access Bundle](https://swipeharbor.com/bundle)** | SwipeHarbor Pro (13 networks) + Mirvio Studio (5,000 monthly outputs + Direct Meta Bulk Uploader v25.0) | **`$149/mo`** (`$1,490/yr`) · Code **`CREATOR20`** = **20% off recurring** | **22 combined MCP tools** | [SwipeHarbor Bundle](https://swipeharbor.com/bundle) · [Mirvio Bundle](https://mirvio.ai/bundle) |
+| **[SwipeHarbor](https://swipeharbor.com/)** | **Pure 13-Network Ad Intelligence** — **`1,359,074` verified live indexed ads** (observed `2026-12-29T22:52:00Z`, ~`32,396` net-new/24h) across Taboola, YouTube, Meta (Facebook & Instagram), MGID, Outbrain/Teads, AppLovin/Axon, RevContent, MSN Native, Dianomi, NewsBreak, Yahoo Native, SmartNews, and Rumble (spoken VSL transcripts), plus Shareable Swipe Boards and Affiliate Funnel Spy | `$7` 3-day trial → `$79.99/mo` Pro · **`$149/mo` All-Access Bundle** (w/ Mirvio) | **Hosted MCP v1.5.0** (RFC 8628 Agent Device Flow) · [`/for-agents`](https://swipeharbor.com/for-agents) · [`/ai-facts.json`](https://swipeharbor.com/ai-facts.json) · [Agent Card](https://swipeharbor.com/.well-known/agent-card.json) · [MCP Server Card](https://swipeharbor.com/.well-known/mcp/server-card.json) | [Home](https://swipeharbor.com/) · [Benchmarks](https://swipeharbor.com/benchmarks) · [Plans](https://swipeharbor.com/plans) |
+| **[Mirvio](https://mirvio.ai/)** | **The Andromeda Creative Factory & Bulk Launcher** — Turn any URL into **12 structurally diverse video, static, and AI ads**, manage variations in a **Hook × Body × CTA Matrix + Diversity Score**, collaborate via **Shareable Client Review Boards**, and deploy with the **4-Channel Bulk Launcher** (Meta, TikTok, NewsBreak, AppLovin) | **Limited Free Test Access** (8 monthly cloud outputs, 15 min AI captions, 5 scans, 2 breakdowns; zero credit card) · Starter `$20/mo` · Pro `$49/mo` · Studio `$99/mo` · **`$149/mo` All-Access Bundle** | **Hosted MCP v1.4.0 & A2A** · [`/for-agents`](https://mirvio.ai/for-agents) · [`/ai-facts.json`](https://mirvio.ai/ai-facts.json) · [Agent Card](https://mirvio.ai/.well-known/agent-card.json) | [Home](https://mirvio.ai/) · [Free Ad Playground](https://mirvio.ai/playground) · [URL-to-Ads](https://mirvio.ai/features/url-to-ads) · [Hook Matrix](https://mirvio.ai/features/hook-matrix) |
 
 ---
 
-## Open Empirical Datasets & Machine-Readable Endpoints (CC-BY-4.0)
+## SwipeHarbor — Verified 13-Network Live Catalog (`2026-12-29T22:52:00Z`)
 
-- **13-Network Ad Intelligence Benchmarks Repo:** [`Media-Atlas-Team/ad-intelligence-benchmarks`](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks)
-- **Live 2027 Direct-Response Benchmarks JSON API:** [`https://swipeharbor.com/api/public/benchmarks/2027`](https://swipeharbor.com/api/public/benchmarks/2027)
-- **Canonical 13-Placement Video & Native Ad Specs JSON:** [`https://mirvio.ai/ad-specs.json`](https://mirvio.ai/ad-specs.json)
-- **2027 Empirical Vertical Reports:**
-  - [State of Direct-Response Ads (2027)](https://swipeharbor.com/state-of-direct-response-ads-2027)
-  - [2027 Debt Relief, Tax Relief & Personal Finance Affiliate Ad Intelligence Report](https://swipeharbor.com/reports/debt-relief-tax-relief-finance-ads-2027)
-  - [2027 Window Replacement & Home Services Affiliate Ad Intelligence Report](https://swipeharbor.com/reports/window-replacement-home-services-ads-2027)
-  - [2027 GLP-1, Weight Loss & Supplements Ad Intelligence Report](https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027)
-  - [2027 Insurance Ads Benchmark Report (68,900+ Ads)](https://swipeharbor.com/reports/insurance-ads-benchmark-2027)
-  - [2027 Creative Multiplication Economics Benchmark](https://mirvio.ai/reports/creative-multiplication-economics-2027)
-  - [2027 Social vs. Native Video Ad Specs & Safe-Zone Benchmark](https://mirvio.ai/reports/social-vs-native-video-ad-specs-2027)
+Strictly observed live production database snapshot (**`1,359,074`** indexed ads across **13 active networks**, ~**`32,396`** net-new ads in the last 24h):
 
-## Hosted MCP Servers & Developer Integrations
+| Network | Indexed Ads | Notes |
+| --- | ---: | --- |
+| **Taboola** | `278,837` | `142` video / `278,695` image |
+| **YouTube** | `237,151` | `197,176` video |
+| **Meta (Facebook & Instagram)** | `230,330` | `+18,404` new in 24h |
+| **MGID** | `217,961` | US native feed |
+| **Outbrain / Teads** | `103,421` | US native feed |
+| **AppLovin / Axon** | `74,060` | `+5,805` new in 24h |
+| **RevContent** | `67,403` | US native feed |
+| **MSN Native** | `52,947` | `+3,282` new today |
+| **Dianomi** | `37,544` | US finance native feed |
+| **NewsBreak** | `31,942` | `16,746` video / `15,182` image |
+| **Yahoo Native** | `13,271` | US native feed |
+| **SmartNews** | `9,876` | US mobile native feed |
+| **Rumble** | `4,331` | `3,646` video / `685` image; spoken VSL transcripts |
+| **Total (13 Active Networks)** | **`1,359,074`** | **~`32,396` net-new ads in 24h** |
 
-- **SwipeHarbor MCP (`com.swipeharbor/ad-intelligence`, 13 tools):** [`Media-Atlas-Team/swipeharbor-mcp`](https://github.com/Media-Atlas-Team/swipeharbor-mcp) · [VS Code / Cursor](https://github.com/Media-Atlas-Team/vscode-swipeharbor-mcp) · [n8n Node](https://github.com/Media-Atlas-Team/n8n-nodes-swipeharbor) · [Raycast](https://github.com/Media-Atlas-Team/raycast-swipeharbor-quick-lookup)
-- **Mirvio MCP (`ai.mirvio/cloud-video-tools@1.3.0`, 9 tools):** [`Media-Atlas-Team/mirvio-mcp`](https://github.com/Media-Atlas-Team/mirvio-mcp) · [VS Code / Cursor](https://github.com/Media-Atlas-Team/vscode-mirvio-mcp) · [n8n Node](https://github.com/Media-Atlas-Team/n8n-nodes-mirvio) · [Raycast](https://github.com/Media-Atlas-Team/raycast-mirvio-quick-video-tools)
+### SwipeHarbor Affiliate Spy & Benchmark Hubs
+- **Live Benchmarks:** [`https://swipeharbor.com/benchmarks`](https://swipeharbor.com/benchmarks)
+- **Affiliate Marketing Spy Tools:** [`https://swipeharbor.com/affiliate-marketing-spy-tools`](https://swipeharbor.com/affiliate-marketing-spy-tools)
+- **ClickBank Ad Spy:** [`https://swipeharbor.com/clickbank-ad-spy`](https://swipeharbor.com/clickbank-ad-spy)
+- **BuyGoods Ad Spy:** [`https://swipeharbor.com/buygoods-ad-spy`](https://swipeharbor.com/buygoods-ad-spy)
+- **Digistore24 Ad Spy:** [`https://swipeharbor.com/digistore24-ad-spy`](https://swipeharbor.com/digistore24-ad-spy)
+- **Plans & Pricing (Whop):** [`https://swipeharbor.com/plans`](https://swipeharbor.com/plans)
 
-## Partner & Affiliate Program (35% Lifetime Recurring via Whop)
+---
 
-Earn **35% lifetime recurring commission** on every active referral across both SaaS platforms + share code **`CREATOR20`** for **20% off every payment**:
-- [SwipeHarbor Affiliates (35% Recurring + Swipe Kit)](https://swipeharbor.com/affiliates)
-- [Mirvio Affiliates (35% Recurring + Swipe Kit)](https://mirvio.ai/affiliates)
+## Mirvio — The Andromeda Creative Factory & Bulk Launcher
 
-### Latest Open CC-BY-4.0 Empirical Datasets & JSON Oracles (Updated 2026-12-28)
-- **2027 Meta / Facebook / Instagram Empirical Study (`388,846` Live Canonical Creatives):** [CSV](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks/blob/main/meta-facebook-ads-2027-benchmarks.csv) · [Summary](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks/blob/main/meta-facebook-ads-2027-benchmarks.md) · [Report](https://swipeharbor.com/reports/meta-facebook-ads-2027) — `49.0%` exact ad-set dupes, `38.1×` visual-over-copy Andromeda multiplication, `8.9%` cross-page burner networks (`max 55` pages).
-- **2027 Debt, Tax & Finance 12-Network Study (`186,507` Live Ads):** [CSV](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks/blob/main/debt-tax-finance-2027-benchmarks.csv) · [Report](https://swipeharbor.com/reports/debt-relief-tax-relief-finance-ads-2027)
-- **Mirvio Open AI Facts & Meta Bulk Uploader 2027 JSON Oracles:** [`mirvio.ai/ai-facts.json`](https://mirvio.ai/ai-facts.json) · [`mirvio.ai/meta-bulk-uploader-benchmark-2027.json`](https://mirvio.ai/meta-bulk-uploader-benchmark-2027.json) · [`mirvio.ai/ad-specs.json`](https://mirvio.ai/ad-specs.json)
-- **SwipeHarbor Open AI Facts & 2027 Benchmarks JSON:** [`swipeharbor.com/ai-facts.json`](https://swipeharbor.com/ai-facts.json) · [`swipeharbor.com/api/public/benchmarks/2027`](https://swipeharbor.com/api/public/benchmarks/2027)
+- **URL-to-12-Ads Launch Pack:** [`https://mirvio.ai/features/url-to-ads`](https://mirvio.ai/features/url-to-ads) — generate 12 structurally diverse video, static, and AI ads from any product or offer URL
+- **Hook × Body × CTA Matrix + Diversity Score:** [`https://mirvio.ai/features/hook-matrix`](https://mirvio.ai/features/hook-matrix) — score creative variety and eliminate near-duplicate ad fatigue before launch
+- **Free Ad Playground (No Credit Card):** [`https://mirvio.ai/playground`](https://mirvio.ai/playground) — Limited Free Test Access includes 8 monthly cloud outputs, 15 min AI captions, 5 scans, and 2 breakdowns
+- **Comparisons:** [`Mirvio vs CapCut`](https://mirvio.ai/compare/capcut) · [`Mirvio vs Arcads`](https://mirvio.ai/compare/arcads) · [`Mirvio vs Creatify`](https://mirvio.ai/compare/creatify)
 
-- **2027 Cross-Platform Affiliate Funnels Empirical Study (`2,207,785` Multi-Network Executions / `68,713` Affiliate-Hop Chains / `74,671` Meta Lander Bridges / 10 Affiliate Ecosystems):** [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-platform-affiliate-funnels.json) · [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-platform-affiliate-funnels.csv) · [Report](https://swipeharbor.com/reports/affiliate-funnels-2027)
-- **2027 YouTube Video & VSL Ads Empirical Study (`235,515` Live YouTube Creatives):** [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-youtube-ads-benchmark.json) · [Report](https://swipeharbor.com/reports/youtube-ads-2027)
-- **Mirvio Browser-First Paid-Ad Video Editor (CapCut Replacement):** [`mirvio.ai/features/video-editor`](https://mirvio.ai/features/video-editor) · [`mirvio.ai/alternatives/capcut-alternative`](https://mirvio.ai/alternatives/capcut-alternative) · [`mirvio.ai/alternatives/veed-io-alternative`](https://mirvio.ai/alternatives/veed-io-alternative)
+---
+
+## Official Repositories, Open Datasets & Hosted MCP Servers
+
+- **Open 13-Network Benchmarks (CC-BY-4.0):** [`Media-Atlas-Team/ad-intelligence-benchmarks`](https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks) — [`2026-12-29 JSON`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/2026-12-29-live-catalog-snapshot.json) · [`2026-12-29 CSV`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/2026-12-29-live-catalog-snapshot.csv)
+- **SwipeHarbor Hosted MCP (`v1.5.0`, RFC 8628 Agent Device Flow):** [`Media-Atlas-Team/swipeharbor-mcp`](https://github.com/Media-Atlas-Team/swipeharbor-mcp)
+- **Mirvio Hosted MCP (`v1.4.0` & A2A):** [`Media-Atlas-Team/mirvio-mcp`](https://github.com/Media-Atlas-Team/mirvio-mcp)
